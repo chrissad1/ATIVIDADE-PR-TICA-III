@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220">
+  <!-- Body / suit -->
+  <path d="M10,220 C10,150 35,128 100,120 C165,128 190,150 190,220 Z" fill="#3b6cbf" stroke="#2a4f9a" stroke-width="2.5"/>
+  <!-- Suit wrinkle details -->
+  <path d="M52,160 Q46,180 40,210" fill="none" stroke="#2a4f9a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M148,160 Q154,180 160,210" fill="none" stroke="#2a4f9a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- White shirt area -->
+  <path d="M83,122 L100,154 L117,122 Z" fill="white"/>
+  <!-- Tie -->
+  <path d="M97,126 L100,154 L103,126 Z" fill="#18182e"/>
+  <!-- Purple collar left -->
+  <path d="M83,122 L90,135 L100,127 Z" fill="#6060b8"/>
+  <!-- Purple collar right -->
+  <path d="M117,122 L110,135 L100,127 Z" fill="#6060b8"/>
+  <!-- Head -->
+  <circle cx="100" cy="67" r="53" fill="#f9d0a2" stroke="#f59a3c" stroke-width="5.5"/>
+</svg>
